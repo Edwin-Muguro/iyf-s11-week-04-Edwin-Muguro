@@ -173,3 +173,81 @@ function calculateTip(bill, tipPercent = 15) {
 console.log(calculateTip(100));
 
 // Task 7.4: Control Flow.
+function checkgrade(score) {
+    if (score >= 90) {
+        return "A";
+    } else if (score >= 80) {
+        return "B";
+    } else if (score >= 70) {
+        return "C";
+    } else if (score >= 60) {
+        return "D";
+    } else {
+        return "F";
+    }
+}
+console.log(checkgrade(95));
+console.log(checkgrade(85));
+console.log(checkgrade(72));
+console.log(checkgrade(55));
+
+Exercise 2: Switch Statement.
+function getDayName(dayNumber) {
+    switch (dayNumber) {
+        case 0:
+            return "Sunday";
+        case 1:
+            return "Monday";
+        case 2:
+            return "Tuesday";
+        case 3:
+            return "Wednesday";
+        case 4:
+            return "Thursday";
+        case 5:
+            return "Friday";
+        case 6:
+            return "Saturday";
+        default:
+            return "Invalid day number";
+    }
+}
+console.log(getDayName(0));
+console.log(getDayName(3));
+console.log(getDayName(7));
+
+// Exercise 3: Loops.
+// For loop
+for (let i = 0; i < 5; i++) {
+    console.log("For Loop Iteration:", i);
+}
+
+// While loop
+let count = 0;
+while (count < 5) {
+    console.log("While Loop Iteration:", count);
+    count++;
+}
+
+// For of array
+const colors = ["red", "green", "blue"];
+for (const color of colors) {
+    console.log("For...of Loop Iteration:", color);
+}
+
+// programme to print numbers 1 to 100.
+let numbers = "";
+for (let i = 1; i <= 100; i++) {
+    numbers += i + " ";
+}
+console.log(numbers);
+
+// print only even numbers from 1 to 50.
+let evenNumbers = "";
+for (let i = 1; i <= 50; i++) {
+    if (i % 2 === 0) {
+        evenNumbers += i + " ";
+    }
+}
+console.log(evenNumbers);
+
